@@ -262,30 +262,13 @@
       .side-nav a { border: none; border-top: 1px solid var(--sidebar-divider); }
     }
   </style>
+  <link rel="stylesheet" href="nav.css">
 </head>
 
 <body>
   <div class="layout">
-    <!-- LEFT SIDEBAR -->
-    <aside class="sidebar">
-      <div class="sidebar-header">
-        <h1 class="sidebar-title">DTLab UTFORSK Partnership Program</h1>
-        <p class="sidebar-subtitle">Department of Biological Sciences Ålesund</p>
-      </div>
-
-      <nav class="side-nav">
-        <!-- 你可以把 active 放在当前页对应的链接上 -->
-        <a href="./part-1.html" class="active">
-          <span class="nav-ico">🏠</span>
-          <span class="nav-text">Student Exchange</span>
-        </a>
-        <a href="./part-2.html">
-          <span class="nav-ico">✍️</span>
-          <span class="nav-text">DT Lab</span>
-        </a>
-      </nav>
-    </aside>
-
+    <aside id="site-nav"></aside>
+    <script src="nav.js"></script>
     <!-- RIGHT CONTENT -->
     <div class="content">
       <main>

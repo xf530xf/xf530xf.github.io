@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PDF Viewer · Docs</title>
+  <title>Student Reports</title>
   <meta name="description" content="Preview PDFs.">
 
   <style>
@@ -155,39 +155,16 @@
 
     code{background:#f2f2f2;padding:2px 6px;border-radius:8px;}
   </style>
+  <link rel="stylesheet" href="nav.css">
 </head>
 
 <body>
   <div class="layout">
-    <aside class="sidebar">
-      <div class="sidebar-header">
-        <h1 class="sidebar-title">📁 My Project</h1>
-        <p class="sidebar-subtitle">Department of Biological Sciences Ålesund</p>
-      </div>
-
-      <nav class="side-nav">
-        <a href="./index.html">
-          <span class="nav-ico">↩️</span>
-          <span class="nav-text">Back to Index</span>
-        </a>
-        <a href="./part-1.html" class="active">
-          <span class="nav-ico">📄</span>
-          <span class="nav-text">Documents</span>
-        </a>
-        <a href="./part-3.html">
-          <span class="nav-ico">✍️</span>
-          <span class="nav-text">Activity</span>
-        </a>
-        <a href="./part-4.html">
-          <span class="nav-ico">🧪</span>
-          <span class="nav-text">Experiment Report</span>
-        </a>
-      </nav>
-    </aside>
-
+    <aside id="site-nav"></aside>
+    <script src="nav.js"></script>
     <div class="content">
       <main>
-        <h1>Experiment Report</h1>
+        <h1>Student Reports</h1>
         <p style="color:var(--muted)">
           This page uses the browser’s built-in PDF viewer. It is typically the most reliable approach on GitHub Pages.
         </p>

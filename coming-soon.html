@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Under Construction · DTLab</title>
+  <link rel="stylesheet" href="nav.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif;
+      background: #ffffff;
+      color: #111111;
+      line-height: 1.6;
+    }
+    a { color: #004aad; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .layout { display: flex; min-height: 100vh; }
+    .content { flex: 1; min-width: 0; }
+    main { max-width: 1100px; margin: 0 auto; padding: 30px 16px 60px; min-height: 60vh; }
+    h1 { font-size: 28px; margin: 0 0 18px; color: #004aad; }
+    .notice {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      padding: 22px 24px;
+      border: 1px dashed #e0b25c;
+      background: #fffaf0;
+      border-radius: 14px;
+      max-width: 720px;
+    }
+    .notice .ico { font-size: 30px; line-height: 1; }
+    .notice h2 { margin: 0 0 4px; font-size: 18px; color: #7a4a00; }
+    .notice p { margin: 0; color: #5a4a30; }
+    .locked { margin-top: 14px; font-size: 14px; color: #444; }
+    footer {
+      border-top: 1px solid #dddddd;
+      text-align: center;
+      color: #444444;
+      padding: 18px 0;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="layout">
+  <aside id="site-nav"></aside>
+  <script src="nav.js"></script>
+
+  <div class="content">
+  <main>
+    <h1 id="title">Under Construction</h1>
+    <div class="notice">
+      <div class="ico">🚧</div>
+      <div>
+        <h2>This page is under construction</h2>
+        <p>The content for this section has not been completed yet and will be added soon.</p>
+      </div>
+    </div>
+    <p class="locked" id="locked" hidden>🔒 This section will have <strong>limited access</strong>.</p>
+  </main>
+
+  <footer>
+    © <span id="year"></span> DTLab Project – All rights reserved.
+  </footer>
+  </div>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const item = window.SITE_NAV && window.SITE_NAV.current;
+    if (item) {
+      document.getElementById('title').textContent = item.label;
+      document.title = item.label + ' · Under Construction · DTLab';
+      if (item.locked) document.getElementById('locked').hidden = false;
+    }
+  </script>
+</body>
+</html>

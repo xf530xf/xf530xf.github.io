@@ -144,41 +144,13 @@
       .side-nav a{border:none;border-top:1px solid var(--sidebar-divider);}
     }
   </style>
+  <link rel="stylesheet" href="nav.css">
 </head>
 
 <body>
   <div class="layout">
-    <!-- LEFT SIDEBAR -->
-    <aside class="sidebar">
-      <div class="sidebar-header">
-        <h1 class="sidebar-title">📁 My Project</h1>
-        <p class="sidebar-subtitle">ABX Pentra XL 80 · Operating Guide</p>
-      </div>
-
-      <nav class="side-nav">
-        <a href="./index.html">
-          <span class="nav-ico">↩️</span>
-          <span class="nav-text">Back to Index</span>
-        </a>
-        <a href="./part-2.html">
-          <span class="nav-ico">🏠</span>
-          <span class="nav-text">Digital Twin</span>
-        </a>
-        <a href="./part-21.html" class="active">
-          <span class="nav-ico">🩸</span>
-          <span class="nav-text">Immunology Course</span>
-        </a>
-        <a href="./part-22.html">
-          <span class="nav-ico">📄</span>
-          <span class="nav-text">ABX Pentra XL80 User Guide</span>
-        </a>
-        <a href="./part-23.html">
-          <span class="nav-ico">👤</span>
-          <span class="nav-text">Histology Course</span>
-        </a>
-      </nav>
-    </aside>
-
+    <aside id="site-nav"></aside>
+    <script src="nav.js"></script>
     <!-- RIGHT CONTENT -->
     <div class="content">
       <main>
