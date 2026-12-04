@@ -42,8 +42,9 @@ const NAV = [
                 label: "Learning Resources",
                 children: [
                   { label: "Videos" },
-                  { label: "Presentations & Wall Chart" },
-                  { label: "Blood Cell Atlas" }
+                  { label: "Presentations & Wall Chart", href: "hematology-presentations.html" },
+                  { label: "Blood Cell Atlas" },
+                  { label: "CellaVision", href: "hematology-cellavision.html" }
                 ]
               },
               {

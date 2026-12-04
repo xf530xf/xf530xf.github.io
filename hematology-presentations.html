@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Presentations &amp; Wall Chart · Hematology</title>
+  <meta name="description" content="Hematology learning resources: CellaVision wall charts for hematopoiesis and body fluids.">
+  <link rel="stylesheet" href="nav.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif;
+      background: #ffffff;
+      color: #111111;
+      line-height: 1.6;
+    }
+    a { color: #004aad; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .layout { display: flex; min-height: 100vh; }
+    .content { flex: 1; min-width: 0; }
+    main { max-width: 1100px; margin: 0 auto; padding: 30px 16px 60px; }
+    h1 { font-size: 28px; margin: 0 0 8px; color: #004aad; }
+    .lead { margin: 0 0 26px; color: #444; }
+    h2 { font-size: 21px; margin: 0 0 6px; color: #004aad; }
+
+    .resource {
+      border: 1px solid #e3e6ea;
+      border-radius: 14px;
+      padding: 22px;
+      margin-bottom: 26px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+    }
+    .meta { font-size: 13.5px; color: #5b6470; margin: 0 0 12px; }
+    .resource p { margin: 0 0 12px; }
+    .preview {
+      display: block;
+      margin: 14px 0 16px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid #e3e6ea;
+      background: #f5f6f8;
+    }
+    .preview img { display: block; width: 100%; height: auto; }
+    .topics { columns: 2; column-gap: 28px; margin: 0 0 14px; padding-left: 20px; }
+    .topics li { break-inside: avoid; margin: 2px 0; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 9px 16px;
+      border-radius: 8px;
+      font-size: 14.5px;
+      font-weight: 600;
+      border: 1px solid #004aad;
+    }
+    .btn.primary { background: #004aad; color: #fff; }
+    .btn.secondary { background: #fff; color: #004aad; }
+    .btn:hover { text-decoration: none; filter: brightness(1.08); }
+    .note { font-size: 13px; color: #6b7380; margin-top: 10px; }
+    .source { font-size: 13px; color: #6b7380; margin-top: 8px; }
+
+    footer {
+      border-top: 1px solid #dddddd;
+      text-align: center;
+      color: #444444;
+      padding: 18px 0;
+      font-size: 14px;
+    }
+    @media (max-width: 640px) {
+      .topics { columns: 1; }
+      .resource { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="layout">
+  <aside id="site-nav"></aside>
+  <script src="nav.js"></script>
+
+  <div class="content">
+  <main>
+    <h1>Presentations &amp; Wall Chart</h1>
+    <p class="lead">Reference wall charts of blood and body fluid cell morphology for the hematology lab course.</p>
+
+    <section class="resource" id="hematopoiesis-wall-chart">
+      <h2>Wall Chart: Hematopoiesis</h2>
+      <p class="meta">Wall chart · PDF (7.5 MB)</p>
+      <p>Maturation of blood cells through erythropoiesis, myelopoiesis, monopoiesis, lymphopoiesis and megakaryopoiesis, with examples of blasts, abnormal promyelocytes, dysplastic granulocytes, toxic changes, immature monocytes, reactive and abnormal lymphocytes, plasma cells and platelet issues.</p>
+      <a class="preview" href="files/hematology/hematopoiesis-wall-chart.pdf" target="_blank" rel="noopener">
+        <img src="image/hematology/hematopoiesis-wall-chart.jpg" alt="Hematopoiesis wall chart" loading="lazy">
+      </a>
+      <div class="actions">
+        <a class="btn primary" href="files/hematology/hematopoiesis-wall-chart.pdf" target="_blank" rel="noopener">Open full-size PDF</a>
+        <a class="btn secondary" href="files/hematology/hematopoiesis-wall-chart.pdf" download>⬇ Download</a>
+      </div>
+    </section>
+
+    <section class="resource" id="body-fluids-wall-chart">
+      <h2>Wall Chart: Body Fluids</h2>
+      <p class="meta">Wall chart · PDF (8.3 MB)</p>
+      <p>Cells found in CSF (including bacterial and viral meningitis), synovial fluid, bronchial lavage, and pleural, peritoneal, pericardial and dialysis fluids, plus urine eosinophils, urine hemosiderin, leukemia/lymphoma cells, non-hematological clumps, mesothelial cells and macrophages.</p>
+      <a class="preview" href="files/hematology/body-fluids-wall-chart.pdf" target="_blank" rel="noopener">
+        <img src="image/hematology/body-fluids-wall-chart.jpg" alt="Body fluids wall chart" loading="lazy">
+      </a>
+      <div class="actions">
+        <a class="btn primary" href="files/hematology/body-fluids-wall-chart.pdf" target="_blank" rel="noopener">Open full-size PDF</a>
+        <a class="btn secondary" href="files/hematology/body-fluids-wall-chart.pdf" download>⬇ Download</a>
+      </div>
+    </section>
+
+    <p class="source">Wall charts by CellaVision.</p>
+  </main>
+
+  <footer>
+    © <span id="year"></span> DTLab Project – All rights reserved.
+  </footer>
+  </div>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
