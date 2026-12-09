@@ -30,7 +30,7 @@ const NAV = [
             href: "part-2.html",
             children: [
               { label: "Unity Play", href: "part-2.html" },
-              { label: "Demo Video", locked: true },
+              { label: "Demo Video", href: "hemostasis-demo-video.html", locked: true },
               { label: "Manual PT-INR Testing Procedure", locked: true },
               { label: "Practice Questions", locked: true }
             ]
